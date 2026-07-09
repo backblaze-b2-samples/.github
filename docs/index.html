@@ -5,15 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Curated Backblaze B2 starter kits, reference applications, integrations, and Labs examples.">
     <title>Build with Backblaze B2</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="https://github.com/backblaze-b2-samples" aria-label="Backblaze B2 Samples on GitHub">
         <span class="brand-mark" aria-hidden="true">B2</span>
-        <span>Backblaze B2 Samples</span>
+        <span class="brand-name">Backblaze</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-product">B2 Samples</span>
       </a>
-      <a class="header-link" href="https://github.com/backblaze-b2-samples">View on GitHub <span aria-hidden="true">↗</span></a>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+        <a class="header-link" href="https://github.com/backblaze-b2-samples">View on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </header>
 
     <main>
@@ -24,6 +32,11 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#catalog">Browse examples</a>
           <a class="button button-secondary" href="https://www.backblaze.com/docs">Read B2 docs <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-metrics" aria-label="Catalog highlights">
+          <span><strong>129</strong> public repositories</span>
+          <span><strong>6</strong> workflow lanes</span>
+          <span><strong>28</strong> featured starting points</span>
         </div>
       </section>
 

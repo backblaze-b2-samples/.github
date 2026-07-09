@@ -73,6 +73,7 @@ const catalogGrid = document.getElementById('catalog-grid');
 const catalogSearch = document.getElementById('catalog-search');
 const catalogCount = document.getElementById('catalog-count');
 const emptyState = document.getElementById('empty-state');
+const themeToggle = document.getElementById('theme-toggle');
 const filterButtons = [...document.querySelectorAll('.filter-button')];
 const laneCards = [...document.querySelectorAll('[data-lane-target]')];
 let activeFilter = 'all';
@@ -116,4 +117,20 @@ function setFilter(filter) {
 filterButtons.forEach((button) => button.addEventListener('click', () => setFilter(button.dataset.filter)));
 laneCards.forEach((card) => card.addEventListener('click', () => setFilter(card.dataset.laneTarget)));
 catalogSearch.addEventListener('input', renderCatalog);
+
+function setTheme(theme) {
+  const isDark = theme === 'dark';
+  document.documentElement.dataset.theme = theme;
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.textContent = isDark ? 'Light mode' : 'Dark mode';
+  window.localStorage.setItem('b2-samples-theme', theme);
+}
+
+const storedTheme = window.localStorage.getItem('b2-samples-theme');
+setTheme(storedTheme === 'dark' || storedTheme === 'light'
+  ? storedTheme
+  : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+themeToggle.addEventListener('click', () => {
+  setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+});
 renderCatalog();
