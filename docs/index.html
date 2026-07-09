@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Curated Backblaze B2 starter kits, reference applications, integrations, and Labs examples.">
+    <title>Build with Backblaze B2</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="https://github.com/backblaze-b2-samples" aria-label="Backblaze B2 Samples on GitHub">
+        <span class="brand-mark" aria-hidden="true">B2</span>
+        <span>Backblaze B2 Samples</span>
+      </a>
+      <a class="header-link" href="https://github.com/backblaze-b2-samples">View on GitHub <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Build with Backblaze B2</p>
+        <h1 id="page-title">Find the right starting point for your B2 project.</h1>
+        <p class="hero-copy">Curated starter kits, reference applications, integrations, and Labs examples for object storage, AI, media, and data workloads.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalog">Browse examples</a>
+          <a class="button button-secondary" href="https://www.backblaze.com/docs">Read B2 docs <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Catalog guidance">
+        <p><strong>Start with a featured project</strong> for a clear, supported learning path.</p>
+        <p><strong>Explore Labs</strong> for focused workflow ideas and technical experiments.</p>
+        <p><strong>Building at scale?</strong> <a href="https://www.backblaze.com/contact-sales/cloud-storage">Talk with a Solutions Engineer ↗</a></p>
+      </section>
+
+      <section class="lane-overview" aria-labelledby="lanes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Browse by outcome</p>
+          <h2 id="lanes-title">Six ways to build with B2</h2>
+        </div>
+        <div class="lane-grid">
+          <button class="lane-card" type="button" data-lane-target="foundations"><span>01</span><strong>Foundations</strong><small>Core storage patterns and developer building blocks.</small></button>
+          <button class="lane-card" type="button" data-lane-target="integrations"><span>02</span><strong>Integrations</strong><small>Framework, partner, edge, and platform examples.</small></button>
+          <button class="lane-card" type="button" data-lane-target="lakehouse"><span>03</span><strong>Data lakehouse</strong><small>Query, manage, and analyze data in B2.</small></button>
+          <button class="lane-card" type="button" data-lane-target="ai"><span>04</span><strong>AI and agents</strong><small>RAG, evaluation, data applications, and developer tools.</small></button>
+          <button class="lane-card" type="button" data-lane-target="media"><span>05</span><strong>Media and vision</strong><small>Audio, video, documents, and computer vision.</small></button>
+          <button class="lane-card" type="button" data-lane-target="resilience"><span>06</span><strong>Resilience</strong><small>Backup, versioning, notifications, and operations.</small></button>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-heading catalog-heading">
+          <div>
+            <p class="eyebrow">Curated examples</p>
+            <h2 id="catalog-title">Browse the catalog</h2>
+          </div>
+          <p id="catalog-count" class="catalog-count" aria-live="polite"></p>
+        </div>
+
+        <div class="catalog-controls">
+          <label class="search-label" for="catalog-search">Search examples</label>
+          <input id="catalog-search" type="search" placeholder="Try “RAG”, “Iceberg”, “upload”, or “backup”">
+          <div class="filter-row" aria-label="Filter by catalog lane">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All examples</button>
+            <button class="filter-button" type="button" data-filter="foundations" aria-pressed="false">Foundations</button>
+            <button class="filter-button" type="button" data-filter="integrations" aria-pressed="false">Integrations</button>
+            <button class="filter-button" type="button" data-filter="lakehouse" aria-pressed="false">Data lakehouse</button>
+            <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI and agents</button>
+            <button class="filter-button" type="button" data-filter="media" aria-pressed="false">Media and vision</button>
+            <button class="filter-button" type="button" data-filter="resilience" aria-pressed="false">Resilience</button>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>No examples match that search. Try a broader term or choose another category.</p>
+      </section>
+
+      <section class="collaboration" aria-labelledby="collaboration-title">
+        <div>
+          <p class="eyebrow">Work with us</p>
+          <h2 id="collaboration-title">Have a workflow worth demonstrating?</h2>
+          <p>Open an issue in the most relevant repository with the use case, desired outcome, and a minimal reproduction when applicable. For B2 account, billing, or production product support, use Backblaze Support.</p>
+        </div>
+        <div class="collaboration-actions">
+          <a class="button button-primary" href="https://github.com/backblaze-b2-samples">Explore repositories <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://help.backblaze.com/hc/en-us">Backblaze Support <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Backblaze B2 Samples</span>
+      <span>Examples are grouped for discoverability; check each repository for its current prerequisites, security guidance, and maintenance status.</span>
+    </footer>
+
+    <script src="catalog.js"></script>
+  </body>
+</html>
