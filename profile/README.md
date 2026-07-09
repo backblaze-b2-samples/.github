@@ -4,7 +4,7 @@ Practical starter kits, reference apps, and Labs experiments for building with [
 
 > **Not sure where to start?** [Browse the curated B2 Samples catalog](https://backblaze-b2-samples.github.io/.github/) to find examples by workflow, including data lakehouse, AI, media, resilience, and integrations.
 
-[Browse the catalog](https://backblaze-b2-samples.github.io/.github/) · [Get started with B2](https://www.backblaze.com/docs) · [Browse every repository](https://github.com/backblaze-b2-samples?tab=repositories) · [B2 S3-Compatible API](https://www.backblaze.com/docs/cloud-storage-s3-compatible-api)
+[Get started with B2](https://www.backblaze.com/docs) · [B2 S3-Compatible API](https://www.backblaze.com/docs/cloud-storage-s3-compatible-api)
 
 ## Start here
 
