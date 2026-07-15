@@ -14,7 +14,6 @@ Practical starter kits, reference apps, and Labs experiments for building with [
 | Build an AI knowledge base | [Agentic RAG Vector Starter Kit](https://github.com/backblaze-b2-samples/agentic-rag-vector-starter-kit) | Document ingestion, semantic search, grounded chat, citations, and B2-backed storage. |
 | Upload directly from a web app | [B2 Browser Upload](https://github.com/backblaze-b2-samples/b2-browser-upload) | Focused examples using both the B2 Native and S3-Compatible APIs. |
 | Learn the S3-Compatible API with Python | [B2 Python S3 Sample](https://github.com/backblaze-b2-samples/b2-python-s3-sample) | A small, approachable B2 quick-start application built with boto3. |
-| Add B2 tools to an AI workflow | [B2 MCP Server](https://github.com/backblaze-b2-samples/b2-mcp-server) | Tools for working with B2's Native, S3-Compatible, Partner, and Backup APIs. |
 
 ## Explore by workflow
 
